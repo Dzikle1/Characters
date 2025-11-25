@@ -1,0 +1,20 @@
+.details-container {
+  padding: 40px;
+  display: flex;
+  gap: 40px;
+  color: #fff;
+}
+
+.details-container img {
+  width: 280px;
+  border-radius: 12px;
+}
+
+.details-info h1 {
+  margin-bottom: 20px;
+}
+
+.details-info p {
+  margin-bottom: 10px;
+  font-size: 1.1rem;
+}
